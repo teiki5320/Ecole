@@ -1,0 +1,92 @@
+<html lang="fr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Liste des fournitures · École Saint-Joseph de Maché</title><meta name="description" content="École Saint-Joseph de Maché (Vendée) : nos classes de la Petite Section au CM2, la vie de l&#39;école, la cantine et les infos pratiques."/><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 120 270&#39;%3E%3Crect x=&#39;20&#39; y=&#39;40&#39; width=&#39;80&#39; height=&#39;170&#39; rx=&#39;18&#39; fill=&#39;%239CC2E5&#39;/%3E%3Cpath d=&#39;M20 206 L60 262 L100 206 Z&#39; fill=&#39;%23F3E3C8&#39;/%3E%3Crect x=&#39;20&#39; y=&#39;10&#39; width=&#39;80&#39; height=&#39;36&#39; rx=&#39;16&#39; fill=&#39;%23F6D5D0&#39;/%3E%3C/svg%3E"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet"/><style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#FBF7F0;color:#2E3350;font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.titre{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+h1{font-size:clamp(40px,5vw,66px);letter-spacing:-.5px}
+h2{font-size:clamp(30px,4vw,46px)}
+h3{font-size:22px;font-weight:600}
+p{margin:0 0 12px}
+a{color:#3D4A7A}a:hover{color:#2E3350}
+img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.section{padding:clamp(36px,6vw,70px) 0}
+.doux{color:#4A5070}.gris{color:#6B7090}
+.intro{font-size:19px;line-height:1.6;color:#4A5070;max-width:580px;margin:10px 0 0}
+.btn{display:inline-block;padding:14px 24px;border-radius:16px;background:#2E3350;color:#fff;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.btn:hover{transform:translateY(-3px);color:#fff}
+.btn.clair{background:#fff;color:#2E3350;border:1.5px solid #D8D0C4}
+.btn.petit{padding:9px 16px;font-size:15px;border-radius:12px}
+.pastille{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:#fff;border:1px solid #E6DED2;font-weight:700;font-size:14px;color:#8A6F68}
+.nav{display:flex;flex-wrap:wrap;gap:8px}
+.nav a{padding:10px 16px;border-radius:999px;color:#2E3350;text-decoration:none;font-weight:700;font-size:15px;display:inline-block;transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.nav a:hover{transform:translateY(-3px)}
+.nav a[aria-current=page]{box-shadow:inset 0 0 0 2px #2E3350}
+.sousnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.sousnav a,.puce{padding:8px 14px;border-radius:999px;background:#fff;border:1px solid #E6DED2;color:#2E3350;text-decoration:none;font-weight:700;font-size:14px}
+.sousnav a[aria-current=page],.puce.active{border-color:transparent}
+.carte{display:block;text-decoration:none;color:inherit;border-radius:22px;transition:transform .25s ease,box-shadow .25s ease}
+.carte:hover{transform:translateY(-6px);box-shadow:0 18px 30px rgba(46,51,80,.12);color:inherit}
+.boite{background:#fff;border:1px solid #E6DED2;border-radius:22px;padding:24px}
+.grille{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.grille.etroite{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:18px}
+.deux{display:flex;flex-wrap:wrap;gap:30px}.deux>.principal{flex:999 1 540px;min-width:0}.deux>aside{flex:1 1 300px;display:flex;flex-direction:column;gap:20px}
+.etiquette{font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
+.alerte{background:#F2C36B;padding:11px 16px;font-weight:700;text-align:center;font-size:16px}
+label{font-weight:700;display:block;margin:0 0 6px}
+input,select,textarea{font:inherit;font-size:16px;width:100%;padding:11px 13px;border-radius:12px;border:1px solid #D8D0C4;background:#fff;color:#2E3350}
+input[type=checkbox],input[type=radio]{width:auto;accent-color:#2E3350}
+textarea{min-height:110px;resize:vertical}
+.champ{margin-bottom:16px}
+.champs{display:grid;gap:0 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cache{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ok{background:#CFE3D4;border-radius:16px;padding:16px 20px;font-weight:700}
+.erreur{background:#F6D5D0;border-radius:16px;padding:16px 20px;font-weight:700}
+.note{background:#FBF1D6;border-radius:18px;padding:14px 18px;font-size:15px;line-height:1.5}
+.texte h2{font-size:28px;margin:26px 0 10px}.texte ul{padding-left:22px;margin:0 0 12px}.texte li{margin-bottom:4px}
+.date{width:52px;flex:0 0 auto;text-align:center;border-radius:12px;padding:6px 0;line-height:1.1}
+.date b{font-size:18px}.date span{font-size:12px;font-weight:700;text-transform:uppercase}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #E6DED2;vertical-align:top;font-size:15px}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.4px;color:#6B7090}
+.defile{overflow-x:auto}
+footer a{color:#6B7090}
+@keyframes saute{0%{transform:translate(0,0)}6%{transform:translate(30px,-40px)}12%,22%{transform:translate(60px,0)}28%{transform:translate(120px,-40px)}34%,44%{transform:translate(180px,0)}50%{transform:translate(240px,-40px)}56%,66%{transform:translate(300px,0)}72%{transform:translate(360px,-40px)}78%,88%{transform:translate(420px,0)}100%{transform:translate(0,0)}}
+@keyframes page{0%,30%{transform:rotateY(0)}60%,100%{transform:rotateY(-170deg)}}
+@keyframes crayon{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-10px) rotate(var(--r))}}
+@keyframes trait{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+@keyframes flotte{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes vapeur{0%{transform:translateY(0);opacity:0}30%{opacity:.8}100%{transform:translateY(-30px);opacity:0}}
+@keyframes cligne{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes coucou{0%,100%{transform:rotate(0)}50%{transform:rotate(-25deg)}}
+@keyframes balance{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.hero-illus{flex:1 1 420px;position:relative;height:380px}
+.marelle{position:relative;max-width:1140px;margin:30px auto 0;height:170px}
+.marelle>div{position:absolute;left:50%;bottom:20px;margin-left:-330px;width:660px;height:130px}
+@media (max-width:720px){
+  body{font-size:16px}
+  .nav{gap:6px}.nav a{padding:8px 12px;font-size:14px}
+  .hero-illus{height:260px;transform:scale(.72);transform-origin:center top;margin-bottom:-80px}
+  .marelle{height:110px;margin-top:10px}.marelle>div{transform:scale(.5);transform-origin:center bottom}
+  .cal .lib{display:none!important}
+  .cal .jour{height:46px!important;padding:5px!important;font-size:14px}
+}
+@media print{header,footer,.alerte,.non-imprime{display:none!important}body{background:#fff}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><header class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px;max-width:1280px"><a href="../../" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit"><span style="width:54px;height:54px;border-radius:50%;background:#F6D5D0;display:flex;align-items:center;justify-content:center;flex:0 0 auto"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><span style="line-height:1.1"><span style="display:block;font-family:Fraunces,serif;font-size:23px;font-weight:600">École Saint-Joseph</span><span style="font-size:14px;color:#8A6F68;font-weight:700;letter-spacing:.5px">MACHÉ · VENDÉE</span></span></a><nav class="nav" aria-label="Menu principal"><a href="../../ecole/" style="background:#F7E6B5">L&#39;école</a><a href="../../classes/" style="background:#CFE0F2">Nos classes</a><a href="../../actualites/" style="background:#CFE3D4">Vie de l&#39;école</a><a href="../../cantine/" style="background:#F6D5D0">Cantine</a><a href="../../infos/" style="background:#DCD3F0" aria-current="page">Infos pratiques</a><a href="../../contact/" style="background:#2E3350;color:#fff">Contact</a></nav></header><main><section class="section" style="padding-top:20px"><div class="wrap" style="max-width:860px"><div class="non-imprime" style="font-size:14px;font-weight:700;color:#6B7090;margin-bottom:18px"><a href="../../infos/#documents" style="color:#6B7090">Infos pratiques</a> › Document</div><article class="boite" style="padding:clamp(22px,4vw,44px)"><div style="display:flex;justify-content:space-between;gap:20px;align-items:flex-start;flex-wrap:wrap"><div><div class="etiquette" style="color:#5E4F94">École Saint-Joseph de Maché</div><h1 style="font-size:clamp(32px,4vw,46px);margin-top:8px">Liste des fournitures</h1><p class="doux" style="margin-top:8px">Le matériel à prévoir pour chaque classe</p></div><button class="btn petit non-imprime" type="button" onclick="window.print()">Imprimer</button></div><div style="margin-top:20px"><div class="texte"><h2>Pour tous</h2><div class="texte"><ul><li>Un cartable sans roulettes, assez grand pour un cahier 24 × 32</li><li>Une gourde marquée au nom de l&#39;enfant</li><li>Une boîte de mouchoirs</li></ul></div><h2>Maternelle (PS-MS et MS-GS)</h2><div class="texte"><ul><li>Un change complet dans un sac en tissu</li><li>Un grand tee-shirt pour la peinture</li><li>Un doudou pour la sieste (petits)</li></ul></div><h2>CP-CE1 et CE1-CE2</h2><div class="texte"><ul><li>Une trousse : crayon à papier, gomme, taille-crayon, colle, ciseaux à bouts ronds</li><li>Des crayons de couleur et des feutres</li><li>Une ardoise blanche et deux feutres</li></ul></div><h2>CE2-CM1 et CM2</h2><div class="texte"><ul><li>Deux trousses complètes (stylos bleu, vert, rouge et noir)</li><li>Une règle de 30 cm, une équerre et un compas</li><li>Un agenda (pas de cahier de textes)</li><li>Une calculatrice simple</li></ul></div><p>Les cahiers et manuels sont fournis par l&#39;école. Merci de tout marquer au nom de l&#39;enfant.</p></div></div></article></div></section></main><footer style="border-top:1px solid #E6DED2;margin-top:50px;padding:34px 0 40px;font-size:15px;color:#6B7090"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start"><div style="display:flex;gap:14px;align-items:flex-end"><svg aria-hidden="true" width="34" height="77" viewBox="0 0 120 270" style="transform-origin:50% 95%;animation:balance 3s ease-in-out infinite;flex:0 0 auto;"><rect x="20" y="40" width="80" height="170" rx="18" fill="#9CC2E5"></rect><rect x="20" y="40" width="80" height="26" rx="12" fill="#83AFD9"></rect><path d="M20 206 L60 262 L100 206 Z" fill="#F3E3C8"></path><path d="M48 246 L60 262 L72 246 Z" fill="#5A88B8"></path><rect x="20" y="10" width="80" height="36" rx="16" fill="#F6D5D0"></rect><ellipse cx="46" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box:fill-box;transform-origin:center;animation:cligne 4s infinite"></ellipse><ellipse cx="74" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box:fill-box;transform-origin:center;animation:cligne 4s infinite"></ellipse><circle cx="48" cy="115" r="2.4" fill="#fff"></circle><circle cx="76" cy="115" r="2.4" fill="#fff"></circle><path d="M50 138 Q60 147 70 138" stroke="#2E3350" stroke-width="4" fill="none" stroke-linecap="round"></path><ellipse cx="34" cy="136" rx="8" ry="5" fill="#F6D5D0"></ellipse><ellipse cx="86" cy="136" rx="8" ry="5" fill="#F6D5D0"></ellipse><g style="transform-origin:100px 160px;animation:coucou 1.4s ease-in-out infinite"><path d="M100 160 Q118 150 116 128" stroke="#83AFD9" stroke-width="8" fill="none" stroke-linecap="round"></path></g></svg><div style="line-height:1.5"><strong style="color:#2E3350">École Saint-Joseph de Maché</strong><br/>7 rue du Lac, 85190 Maché<br/>02 51 54 23 05 · ec.mache.stjoseph@ddec85.org</div></div><div style="display:flex;flex-wrap:wrap;gap:6px 18px;max-width:560px"><a href="../../actualites/">Actualités</a><a href="../../agenda/">Agenda</a><a href="../../ogec/">OGEC</a><a href="../../bilboquet/">Le Bilboquet</a><a href="../../enfants/">Coin des enfants</a><a href="../../preinscription/">Pré-inscription</a><a href="../../aide/">Pose ta question</a><a href="../../archives/">Archives</a><a href="../../mentions-legales/">Mentions légales</a><a href="../../confidentialite/">Confidentialité</a></div></div><div class="wrap" style="margin-top:20px;font-size:14px">École Saint-Joseph de Maché · Enseignement catholique de Vendée</div></footer>
+<div class="non-imprime" style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:#2E3350;color:#fff;border-radius:16px;padding:10px 16px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.2);text-align:center">
+Aperçu de démonstration : contenus d'exemple. Les formulaires, l'album familles et l'administration ne fonctionnent que sur le vrai site.</div>
+<script>(()=>{const B="../../";
+const n=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ');
+const V=new Set('le la les de des du un une et a au aux en est ce que qui quoi quel quelle pour mon ma mes je on il elle comment ou quand faut peut se sur dans avec pas ne votre vos nous vous enfant'.split(' '));
+const mots=t=>n(t).split(/\s+/).filter(m=>m.length>1&&!V.has(m));
+const proche=(a,b)=>a===b||(a.length>3&&b.length>3&&(a.startsWith(b.slice(0,4))||b.startsWith(a.slice(0,4))));
+document.addEventListener('submit',async e=>{const f=e.target;e.preventDefault();e.stopImmediatePropagation();
+ if(!f.hasAttribute('data-aide')){alert("Aperçu de démonstration : ce formulaire fonctionnera sur le vrai site.");return}
+ const r=f.parentElement.querySelector('[data-reponses]'),q=mots(f.q.value);if(!q.length)return;
+ const faq=await (await fetch(B+'faq.json')).json();
+ const sc=(t,p)=>{const m=mots(t);return q.reduce((s,x)=>s+(m.some(y=>proche(y,x))?p:0),0)};
+ const res=faq.map(x=>({...x,s:sc(x.mots_cles,3)+sc(x.question,2)+sc(x.reponse,1)})).filter(x=>x.s>=2).sort((a,b)=>b.s-a.s).slice(0,3);
+ r.innerHTML='';if(!res.length){r.innerHTML='<div style="background:#fff;border-radius:14px;padding:14px 16px">Je n\'ai pas trouvé de réponse. Appelez l\'école au 02 51 54 23 05.</div>';return}
+ for(const x of res){const el=document.createElement('div');el.style.cssText='background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:8px';const t=document.createElement('div');t.style.fontWeight='700';t.textContent=x.question;const p=document.createElement('div');p.textContent=x.reponse;el.append(t,p);r.append(el)}
+},true)})()</script></body></html>
