@@ -1,0 +1,24 @@
+name = "ecole-mache"
+main = "src/index.tsx"
+compatibility_date = "2024-10-22"
+
+# Base de données : articles, agenda, membres, conversations WhatsApp
+[[d1_databases]]
+binding = "DB"
+database_name = "ecole-mache"
+database_id = "A_REMPLIR_APRES_wrangler_d1_create"
+
+# Photos (originaux privés + versions publiques)
+[[r2_buckets]]
+binding = "PHOTOS"
+bucket_name = "ecole-mache-photos"
+
+[vars]
+NOM_ECOLE = "École Saint-Joseph"
+CLICETMIAM_CODE = "A_REMPLIR"
+WHATSAPP_PHONE_NUMBER_ID = "A_REMPLIR"
+
+# Secrets (jamais dans ce fichier) :
+#   wrangler secret put WHATSAPP_TOKEN        -> jeton d'accès de l'API WhatsApp Cloud
+#   wrangler secret put WHATSAPP_VERIFY_TOKEN -> mot choisi pour valider le webhook
+#   wrangler secret put WHATSAPP_APP_SECRET   -> secret de l'appli Meta (signature des messages)

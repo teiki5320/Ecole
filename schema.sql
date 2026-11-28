@@ -1,0 +1,83 @@
+-- Classes de l'école
+CREATE TABLE IF NOT EXISTS classes (
+  slug TEXT PRIMARY KEY,          -- ex. 'cp-ce1'
+  nom TEXT NOT NULL,              -- ex. 'CP-CE1'
+  sous_titre TEXT,                -- ex. 'Premières lectures'
+  couleur TEXT NOT NULL,          -- couleur pastel de la carte
+  ordre INTEGER NOT NULL,
+  code_familles TEXT              -- code d'accès aux albums des familles
+);
+
+-- Personnes autorisées à publier (par leur numéro WhatsApp)
+CREATE TABLE IF NOT EXISTS membres (
+  telephone TEXT PRIMARY KEY,     -- format international sans +, ex. '33612345678'
+  nom TEXT NOT NULL,
+  role TEXT NOT NULL CHECK (role IN ('enseignant', 'direction', 'ogec', 'cantine')),
+  classe_slug TEXT REFERENCES classes(slug),
+  recoit_absences INTEGER NOT NULL DEFAULT 0
+);
+
+-- Articles publiés (ou en attente de validation)
+CREATE TABLE IF NOT EXISTS articles (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  titre TEXT NOT NULL,
+  texte TEXT NOT NULL,
+  classe_slug TEXT REFERENCES classes(slug),   -- NULL = toute l'école
+  visibilite TEXT NOT NULL CHECK (visibilite IN ('public', 'familles')),
+  statut TEXT NOT NULL DEFAULT 'publie' CHECK (statut IN ('attente', 'publie', 'retire')),
+  auteur_telephone TEXT,
+  cree_le TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS photos (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  article_id INTEGER NOT NULL REFERENCES articles(id),
+  cle_originale TEXT NOT NULL,    -- clé R2 de la photo nette (familles)
+  cle_publique TEXT,              -- clé R2 de la version floutée (NULL tant que non traitée)
+  ordre INTEGER NOT NULL DEFAULT 0
+);
+
+-- Agenda (école, classes, OGEC, vacances)
+CREATE TABLE IF NOT EXISTS evenements (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  titre TEXT NOT NULL,
+  date_debut TEXT NOT NULL,       -- 'AAAA-MM-JJ'
+  date_fin TEXT,
+  type TEXT NOT NULL CHECK (type IN ('classe', 'ecole', 'ogec', 'vacances')),
+  classe_slug TEXT REFERENCES classes(slug),
+  lieu TEXT,
+  lien TEXT                       -- ex. billetterie HelloAsso
+);
+
+-- Absences signalées par les parents
+CREATE TABLE IF NOT EXISTS absences (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  telephone_parent TEXT NOT NULL,
+  message TEXT NOT NULL,
+  classe_slug TEXT REFERENCES classes(slug),
+  recue_le TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- État de chaque conversation WhatsApp en cours
+CREATE TABLE IF NOT EXISTS conversations (
+  telephone TEXT PRIMARY KEY,
+  etape TEXT NOT NULL,            -- 'attente_classe' | 'attente_visibilite' | 'absence_classe'
+  brouillon TEXT NOT NULL,        -- JSON : texte, médias, classe
+  maj_le TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Bandeau d'alerte (une seule ligne active à la fois)
+CREATE TABLE IF NOT EXISTS alertes (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  texte TEXT NOT NULL,
+  active INTEGER NOT NULL DEFAULT 1,
+  cree_le TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+INSERT OR IGNORE INTO classes (slug, nom, sous_titre, couleur, ordre) VALUES
+  ('ps-ms',   'PS-MS',   'Petits & moyens',          '#F7E6B5', 1),
+  ('ms-gs',   'MS-GS',   'Moyens & grands',          '#F6D5D0', 2),
+  ('cp-ce1',  'CP-CE1',  'Premières lectures',       '#CFE0F2', 3),
+  ('ce1-ce2', 'CE1-CE2', 'Écrire & compter',         '#CFE3D4', 4),
+  ('ce2-cm1', 'CE2-CM1', 'Explorer le monde',        '#DCD3F0', 5),
+  ('cm2',     'CM2',     'En route pour le collège', '#F3DCC4', 6);
