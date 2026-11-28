@@ -95,4 +95,4 @@ npm run deploy
 
 ## Maquettes
 
-Les maquettes de référence sont dans `maquettes/` (accueil, classe, cantine, agenda, mascotte, parcours WhatsApp, fiche enseignants A4).
+Les maquettes de référence sont dans `maquettes/` (accueil, classe, cantine, agenda, mascotte, parcours WhatsApp) et les fiches A4 à imprimer : `fiche-enseignants-a4` (publier des photos) et `fiche-ogec-a4` (annoncer un événement). Avant d'imprimer, remplacer `[NUMÉRO]`, `[NOM]` et `[TÉLÉPHONE]`.
