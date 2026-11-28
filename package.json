@@ -7,7 +7,12 @@
     "deploy": "wrangler deploy",
     "check": "tsc --noEmit",
     "db:init": "wrangler d1 execute ecole-mache --local --file=schema.sql",
-    "db:init:remote": "wrangler d1 execute ecole-mache --remote --file=schema.sql"
+    "db:init:remote": "wrangler d1 execute ecole-mache --remote --file=schema.sql",
+    "db:seed": "node outils/generer-seed.mjs && wrangler d1 execute ecole-mache --local --file=seed.sql",
+    "db:seed:remote": "wrangler d1 execute ecole-mache --remote --file=seed.sql",
+    "db:clean-exemples": "wrangler d1 execute ecole-mache --local --file=nettoyage-exemples.sql",
+    "db:clean-exemples:remote": "wrangler d1 execute ecole-mache --remote --file=nettoyage-exemples.sql",
+    "db:reset": "rm -rf .wrangler/state/v3/d1 && npm run db:init && npm run db:seed"
   },
   "dependencies": {
     "hono": "^4.6.0"

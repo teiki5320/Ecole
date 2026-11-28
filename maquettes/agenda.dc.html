@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Agenda</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF7F0}
+a{color:#3D4A7A}a:hover{color:#2E3350}
+.btn{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.btn:hover{transform:translateY(-3px)}
+@keyframes cligne{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes coucou{0%,100%{transform:rotate(0)}50%{transform:rotate(-25deg)}}
+@keyframes balance{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+</style>
+</helmet>
+<div style="font-family: Nunito, sans-serif; color: #2E3350; overflow: hidden">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 40px; max-width: 1280px; margin: 0 auto; box-sizing: border-box">
+<a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2E3350"><div style="width: 54px; height: 54px; border-radius: 50%; background: #F6D5D0; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><div style="line-height: 1.1"><div style="font-family: Fraunces, serif; font-size: 23px; font-weight: 600">École Saint-Joseph</div><div style="font-size: 14px; color: #8A6F68; font-weight: 700; letter-spacing: .5px">MACHÉ · VENDÉE</div></div></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px; font-weight: 700; font-size: 15px">
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #F7E6B5; color: #2E3350; text-decoration: none">L'école</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #CFE0F2; color: #2E3350; text-decoration: none">Nos classes</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #CFE3D4; color: #2E3350; text-decoration: none; box-shadow: inset 0 0 0 2px #2E3350">Vie de l'école</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #F6D5D0; color: #2E3350; text-decoration: none">Cantine</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #DCD3F0; color: #2E3350; text-decoration: none">Infos pratiques</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #2E3350; color: #fff; text-decoration: none">Contact</a>
+</nav>
+</header>
+
+<section style="padding: 30px 40px 30px; background: linear-gradient(#EEF6F0, #FBF7F0)">
+<div style="max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div><h1 style="font-family: Fraunces, serif; font-weight: 500; font-size: clamp(44px, 5vw, 66px); line-height: 1.05; margin: 0 0 10px">L'agenda de l'école</h1>
+<p style="font-size: 19px; line-height: 1.6; color: #4A5070; margin: 0; max-width: 540px">Sorties, fêtes, réunions et vacances, au même endroit.</p></div>
+<div style="display: flex; align-items: flex-end; gap: 16px"><svg aria-hidden="true" style="transform-origin: 50% 95%; animation: balance 3s ease-in-out infinite" width="56" height="126" viewBox="0 0 120 270"><rect x="20" y="40" width="80" height="170" rx="18" fill="#9CC2E5"/><rect x="20" y="40" width="80" height="26" rx="12" fill="#83AFD9"/><path d="M20 206 L60 262 L100 206 Z" fill="#F3E3C8"/><path d="M48 246 L60 262 L72 246 Z" fill="#5A88B8"/><rect x="20" y="10" width="80" height="36" rx="16" fill="#F6D5D0"/><ellipse cx="46" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box: fill-box; transform-origin: center; animation: cligne 4s infinite"/><ellipse cx="74" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box: fill-box; transform-origin: center; animation: cligne 4s infinite"/><circle cx="48" cy="115" r="2.4" fill="#fff"/><circle cx="76" cy="115" r="2.4" fill="#fff"/><path d="M50 138 Q60 147 70 138" stroke="#2E3350" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="34" cy="136" rx="8" ry="5" fill="#F6D5D0"/><ellipse cx="86" cy="136" rx="8" ry="5" fill="#F6D5D0"/><g style="transform-origin: 100px 160px; animation: coucou 1.4s ease-in-out infinite"><path d="M100 160 Q118 150 116 128" stroke="#83AFD9" stroke-width="8" fill="none" stroke-linecap="round"/></g></svg><a href="#" class="btn" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 16px; background: #2E3350; color: #fff; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4M16 3v4M12 11v6M9 14h6"/></svg>Ajouter à mon téléphone</a></div>
+</div>
+</section>
+
+<section style="padding: 10px 40px 70px">
+<div style="max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 30px">
+<div style="flex: 999 1 560px; min-width: 0; background: #fff; border-radius: 26px; padding: 26px; border: 1px solid #E6DED2">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px">
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px">Décembre 2026</div>
+<div style="display: flex; gap: 8px"><button type="button" aria-label="Mois précédent" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D8D0C4; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Mois suivant" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #D8D0C4; background: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; text-align: center; font-size: 13px; font-weight: 700; color: #6B7090; margin-bottom: 6px"><div>LUN</div><div>MAR</div><div>MER</div><div>JEU</div><div>VEN</div><div>SAM</div><div>DIM</div></div>
+<div style="display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; font-size: 16px; font-weight: 700">
+<div></div>
+<div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">1</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">2</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">3</div>
+<div style="height: 64px; border-radius: 12px; background: #CFE0F2; padding: 8px">4<div style="font-size: 11px; font-weight: 700; margin-top: 4px">Bibliothèque</div></div>
+<div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px; color: #9A9FB5">5</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px; color: #9A9FB5">6</div>
+<div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">7</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">8</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">9</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">10</div>
+<div style="height: 64px; border-radius: 12px; background: #DCD3F0; padding: 8px">11<div style="font-size: 11px; font-weight: 700; margin-top: 4px">Marché OGEC</div></div>
+<div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px; color: #9A9FB5">12</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px; color: #9A9FB5">13</div>
+<div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">14</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">15</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">16</div><div style="height: 64px; border-radius: 12px; background: #F7F3EC; padding: 8px">17</div>
+<div style="height: 64px; border-radius: 12px; background: #F6D5D0; padding: 8px">18<div style="font-size: 11px; font-weight: 700; margin-top: 4px">Spectacle</div></div>
+<div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">19</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">20</div>
+<div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">21<div style="font-size: 11px; font-weight: 700; margin-top: 4px">Vacances</div></div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">22</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">23</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">24</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">25</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">26</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">27</div>
+<div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">28</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">29</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">30</div><div style="height: 64px; border-radius: 12px; background: #F7E6B5; padding: 8px">31</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; font-size: 14px; font-weight: 700"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #CFE0F2"></span>Classes</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #F6D5D0"></span>Toute l'école</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #DCD3F0"></span>OGEC</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; border-radius: 4px; background: #F7E6B5"></span>Vacances</span></div>
+</div>
+
+<aside style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Prochainement</div>
+<div style="background: #fff; border-radius: 20px; padding: 18px; display: flex; gap: 14px; align-items: center; border-left: 6px solid #CFE0F2"><div style="text-align: center; line-height: 1.1; width: 46px"><b style="font-size: 22px">4</b><br><span style="font-size: 12px; font-weight: 700">DÉC.</span></div><div><div style="font-weight: 700; font-size: 17px">Sortie à la bibliothèque</div><div style="font-size: 14px; color: #6B7090">CP-CE1 · matin</div></div></div>
+<div style="background: #fff; border-radius: 20px; padding: 18px; display: flex; gap: 14px; align-items: center; border-left: 6px solid #DCD3F0"><div style="text-align: center; line-height: 1.1; width: 46px"><b style="font-size: 22px">11</b><br><span style="font-size: 12px; font-weight: 700">DÉC.</span></div><div style="flex: 1 1 auto"><div style="font-weight: 700; font-size: 17px">Marché de Noël</div><div style="font-size: 14px; color: #6B7090">OGEC · cour de l'école</div></div><a href="#" style="font-size: 14px; font-weight: 700; color: #5E4F94">Billets</a></div>
+<div style="background: #fff; border-radius: 20px; padding: 18px; display: flex; gap: 14px; align-items: center; border-left: 6px solid #F6D5D0"><div style="text-align: center; line-height: 1.1; width: 46px"><b style="font-size: 22px">18</b><br><span style="font-size: 12px; font-weight: 700">DÉC.</span></div><div><div style="font-weight: 700; font-size: 17px">Spectacle de Noël</div><div style="font-size: 14px; color: #6B7090">Toute l'école · salle [LIEU]</div></div></div>
+<div style="background: #FBF1D6; border-radius: 20px; padding: 16px 18px; font-size: 15px; line-height: 1.5">Événements d'exemple. Les vrais seront ajoutés par l'école et l'OGEC, par simple message WhatsApp. Dates de vacances : calendrier officiel de la zone B.</div>
+</aside>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E6DED2; padding: 30px 40px; text-align: center; font-size: 14px; color: #6B7090">École Saint-Joseph · 7 rue du Lac, 85190 Maché · 02 51 54 23 05</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

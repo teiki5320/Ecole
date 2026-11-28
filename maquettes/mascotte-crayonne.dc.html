@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Idées de mascotte</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#3D4A7A}a:hover{color:#2E3350}
+@keyframes cligne{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes sautille{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes ecrit{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@keyframes nage{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}
+@keyframes ombre{0%,100%{transform:scaleX(1);opacity:.25}50%{transform:scaleX(.7);opacity:.12}}
+@keyframes coucou{0%,100%{transform:rotate(0)}50%{transform:rotate(-25deg)}}
+.oeil{transform-box:fill-box;transform-origin:center;animation:cligne 4s infinite}
+</style>
+</helmet>
+<div style="width: 1280px; height: 900px; box-sizing: border-box; padding: 56px 60px; font-family: Nunito, sans-serif; color: #2E3350; background: #FBF7F0; display: flex; flex-direction: column; gap: 34px">
+<div>
+<h1 style="font-family: Fraunces, serif; font-weight: 500; font-size: 48px; margin: 0">Une mascotte pour l'école</h1>
+<p style="font-size: 19px; color: #4A5070; margin: 8px 0 0">Trois idées dans le style pastel du site. Chacune bouge doucement et pourra servir sur les affiches, les invitations et la fiche des enseignants.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; flex: 1 1 auto">
+
+<div style="background: #fff; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; border: 1px solid #E6DED2">
+<div style="height: 330px; border-radius: 22px; background: #F7E6B5; position: relative; overflow: hidden" aria-hidden="true">
+<div style="position: absolute; left: 50%; bottom: 34px; width: 110px; height: 14px; margin-left: -55px; border-radius: 50%; background: #2E3350; animation: ombre 2s ease-in-out infinite"></div>
+<svg style="position: absolute; left: 50%; top: 26px; margin-left: -60px; transform-origin: 50% 90%; animation: ecrit 2.4s ease-in-out infinite" width="120" height="270" viewBox="0 0 120 270"><rect x="20" y="40" width="80" height="170" rx="18" fill="#9CC2E5"/><rect x="20" y="40" width="80" height="26" rx="12" fill="#83AFD9"/><path d="M20 206 L60 262 L100 206 Z" fill="#F3E3C8"/><path d="M48 246 L60 262 L72 246 Z" fill="#5A88B8"/><rect x="20" y="10" width="80" height="36" rx="16" fill="#F6D5D0"/><ellipse class="oeil" cx="46" cy="118" rx="7" ry="9" fill="#2E3350"/><ellipse class="oeil" cx="74" cy="118" rx="7" ry="9" fill="#2E3350"/><circle cx="48" cy="115" r="2.4" fill="#fff"/><circle cx="76" cy="115" r="2.4" fill="#fff"/><path d="M50 138 Q60 147 70 138" stroke="#2E3350" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="34" cy="136" rx="8" ry="5" fill="#F6D5D0"/><ellipse cx="86" cy="136" rx="8" ry="5" fill="#F6D5D0"/><g style="transform-origin: 100px 160px; animation: coucou 1.4s ease-in-out infinite"><path d="M100 160 Q118 150 116 128" stroke="#83AFD9" stroke-width="8" fill="none" stroke-linecap="round"/></g></svg>
+</div>
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 18px">1. Crayonne</div>
+<p style="font-size: 16px; line-height: 1.5; color: #4A5070; margin: 6px 0 0">Un crayon de couleur souriant qui fait coucou. Facile à décliner dans toutes les couleurs des classes.</p>
+</div>
+
+<div style="background: #fff; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; border: 1px solid #E6DED2">
+<div style="height: 330px; border-radius: 22px; background: #EEF4FA; position: relative; overflow: hidden" aria-hidden="true">
+<svg style="position: absolute; left: 20px; right: 20px; bottom: 26px" width="300" height="80" viewBox="0 0 300 80" fill="none" stroke="#B9AFA1" stroke-width="3" stroke-dasharray="7 4"><rect x="10" y="10" width="60" height="60" rx="4"/><rect x="70" y="10" width="60" height="60" rx="4"/><rect x="130" y="10" width="60" height="60" rx="4"/><rect x="190" y="10" width="60" height="60" rx="4"/></svg>
+<div style="position: absolute; left: 50%; bottom: 66px; width: 100px; height: 14px; margin-left: -50px; border-radius: 50%; background: #2E3350; animation: ombre 1.2s ease-in-out infinite"></div>
+<svg style="position: absolute; left: 50%; bottom: 74px; margin-left: -75px; animation: sautille 1.2s ease-in-out infinite" width="150" height="130" viewBox="0 0 150 130"><path d="M20 80 C 10 40 50 12 85 14 C 125 16 145 50 135 85 C 126 115 90 124 66 122 C 38 120 26 104 20 80 Z" fill="#C9776A"/><path d="M40 50 C 55 30 80 26 95 30" stroke="#E3A397" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/><ellipse class="oeil" cx="62" cy="72" rx="7" ry="9" fill="#2E3350"/><ellipse class="oeil" cx="96" cy="72" rx="7" ry="9" fill="#2E3350"/><circle cx="64" cy="69" r="2.4" fill="#fff"/><circle cx="98" cy="69" r="2.4" fill="#fff"/><path d="M68 92 Q79 102 90 92" stroke="#2E3350" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="48" cy="90" rx="8" ry="5" fill="#F6D5D0"/><ellipse cx="110" cy="90" rx="8" ry="5" fill="#F6D5D0"/></svg>
+</div>
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 18px">2. Galet</div>
+<p style="font-size: 16px; line-height: 1.5; color: #4A5070; margin: 6px 0 0">Le caillou de la marelle de la page d'accueil, qui saute de case en case. Il fait le lien avec le jeu de la cour de récré.</p>
+</div>
+
+<div style="background: #fff; border-radius: 28px; padding: 26px; display: flex; flex-direction: column; border: 1px solid #E6DED2">
+<div style="height: 330px; border-radius: 22px; background: #CFE3D4; position: relative; overflow: hidden" aria-hidden="true">
+<svg style="position: absolute; left: 0; bottom: 0; width: 100%; height: 110px" viewBox="0 0 400 110" preserveAspectRatio="none"><path d="M0 40 C 60 20 120 60 200 40 S 340 20 400 40 V110 H0Z" fill="#9CC2E5"/><path d="M0 60 C 80 45 140 75 220 58 S 350 48 400 60" stroke="#CFE0F2" stroke-width="4" fill="none"/></svg>
+<svg style="position: absolute; left: 50%; bottom: 52px; margin-left: -90px; animation: nage 2.6s ease-in-out infinite" width="180" height="200" viewBox="0 0 180 200"><ellipse cx="96" cy="150" rx="72" ry="42" fill="#F7E6B5"/><path d="M150 140 Q178 118 172 150 Q166 168 148 160 Z" fill="#F2D88E"/><circle cx="78" cy="78" r="48" fill="#F7E6B5"/><path d="M40 60 Q60 30 92 34" stroke="#F2D88E" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M28 86 Q10 92 28 100 Q40 104 46 94 Z" fill="#F2B56B"/><ellipse class="oeil" cx="66" cy="76" rx="6" ry="8" fill="#2E3350"/><ellipse class="oeil" cx="96" cy="76" rx="6" ry="8" fill="#2E3350"/><circle cx="68" cy="73" r="2.2" fill="#fff"/><circle cx="98" cy="73" r="2.2" fill="#fff"/><ellipse cx="108" cy="94" rx="8" ry="5" fill="#F6D5D0"/><path d="M60 148 Q90 128 122 148" stroke="#F2D88E" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M44 30 L58 14 L64 34 Z" fill="#CFE0F2"/><rect x="40" y="22" width="34" height="10" rx="5" fill="#2E3350" transform="rotate(-18 57 27)"/></svg>
+</div>
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 18px">3. Plume, le caneton du lac</div>
+<p style="font-size: 16px; line-height: 1.5; color: #4A5070; margin: 6px 0 0">Un caneton coiffé d'une petite toque de diplômé, clin d'œil à la rue du Lac et au lac d'Apremont tout proche.</p>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

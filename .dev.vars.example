@@ -1,0 +1,2 @@
+# Copiez ce fichier en .dev.vars (jamais commité) pour le développement local.
+ADMIN_MOT_DE_PASSE=choisissez-un-mot-de-passe

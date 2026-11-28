@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Classe CP-CE1</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF7F0}
+a{color:#3D4A7A}a:hover{color:#2E3350}
+@keyframes crayon{0%,100%{transform:translateY(0) rotate(-14deg)}50%{transform:translateY(-8px) rotate(-10deg)}}
+.btn{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.btn:hover{transform:translateY(-3px)}
+.carte{transition:transform .25s ease,box-shadow .25s ease}
+.carte:hover{transform:translateY(-6px);box-shadow:0 18px 30px rgba(46,51,80,.12)}
+@keyframes cligne{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes coucou{0%,100%{transform:rotate(0)}50%{transform:rotate(-25deg)}}
+@keyframes balance{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+</style>
+</helmet>
+<div style="font-family: Nunito, sans-serif; color: #2E3350; overflow: hidden">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 40px; max-width: 1280px; margin: 0 auto; box-sizing: border-box">
+<a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2E3350"><div style="width: 54px; height: 54px; border-radius: 50%; background: #F6D5D0; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><div style="line-height: 1.1"><div style="font-family: Fraunces, serif; font-size: 23px; font-weight: 600">École Saint-Joseph</div><div style="font-size: 14px; color: #8A6F68; font-weight: 700; letter-spacing: .5px">MACHÉ · VENDÉE</div></div></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px; font-weight: 700; font-size: 15px">
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #F7E6B5; color: #2E3350; text-decoration: none">L'école</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #CFE0F2; color: #2E3350; text-decoration: none; box-shadow: inset 0 0 0 2px #2E3350">Nos classes</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #CFE3D4; color: #2E3350; text-decoration: none">Vie de l'école</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #F6D5D0; color: #2E3350; text-decoration: none">Cantine</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #DCD3F0; color: #2E3350; text-decoration: none">Infos pratiques</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #2E3350; color: #fff; text-decoration: none">Contact</a>
+</nav>
+</header>
+
+<section style="padding: 20px 40px 50px; background: linear-gradient(#EEF4FA, #FBF7F0)">
+<div style="max-width: 1140px; margin: 0 auto">
+<div style="font-size: 14px; font-weight: 700; color: #6B7090"><a href="#" style="color: #6B7090">Nos classes</a> › CP-CE1</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 8px">
+<a href="#" style="padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #E6DED2; color: #2E3350; text-decoration: none; font-weight: 700; font-size: 14px">PS-MS</a>
+<a href="#" style="padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #E6DED2; color: #2E3350; text-decoration: none; font-weight: 700; font-size: 14px">MS-GS</a>
+<a href="#" style="padding: 8px 14px; border-radius: 999px; background: #CFE0F2; color: #2E3350; text-decoration: none; font-weight: 700; font-size: 14px">CP-CE1</a>
+<a href="#" style="padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #E6DED2; color: #2E3350; text-decoration: none; font-weight: 700; font-size: 14px">CE1-CE2</a>
+<a href="#" style="padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #E6DED2; color: #2E3350; text-decoration: none; font-weight: 700; font-size: 14px">CE2-CM1</a>
+<a href="#" style="padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid #E6DED2; color: #2E3350; text-decoration: none; font-weight: 700; font-size: 14px">CM2</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; margin-top: 20px">
+<div style="flex: 1 1 520px">
+<h1 style="font-family: Fraunces, serif; font-weight: 500; font-size: clamp(44px, 5vw, 66px); line-height: 1.05; margin: 0 0 10px">La classe des CP-CE1</h1>
+<p style="font-size: 19px; line-height: 1.6; color: #4A5070; margin: 0; max-width: 560px">L'année des premières lectures ! Retrouvez ici les nouvelles de la classe, les photos et les petits mots de l'enseignante.</p>
+</div>
+<div style="flex: 0 1 340px; display: flex; align-items: center; gap: 16px; background: #fff; border: 1px solid #E6DED2; border-radius: 22px; padding: 18px 20px">
+<div style="width: 64px; height: 64px; flex: 0 0 auto; border-radius: 50%; background: #CFE0F2; display: flex; align-items: center; justify-content: center; font-family: Fraunces, serif; font-size: 24px; font-weight: 600">M</div>
+<div style="line-height: 1.4"><div style="font-weight: 700; font-size: 17px">[NOM DE L'ENSEIGNANTE]</div><div style="font-size: 15px; color: #6B7090">[NOMBRE] élèves · [SALLE]</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 10px 40px 60px">
+<div style="max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 30px">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<h2 style="font-family: Fraunces, serif; font-weight: 500; font-size: 36px; margin: 0">Les nouvelles de la classe</h2>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 24px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 260px; min-height: 200px; background: linear-gradient(#CFE0F2 55%, #CFE3D4 55%)"></div>
+<div style="flex: 1 1 280px; padding: 24px 26px"><div style="font-size: 13px; font-weight: 700; color: #3D5F8A; letter-spacing: .4px">AUJOURD'HUI · 6 PHOTOS</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 26px; margin: 6px 0 8px">Sortie au lac d'Apremont</div><div style="font-size: 16px; line-height: 1.55; color: #4A5070">Sortie au lac avec les CP ce matin, on a observé les canards !</div><div style="display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-size: 14px; font-weight: 700; color: #3F6B4C"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3F6B4C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Album réservé aux familles</div></div>
+</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px">
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 22px; overflow: hidden"><div style="height: 140px; background: #F6D5D0"></div><div style="padding: 16px 20px 20px"><div style="font-size: 13px; font-weight: 700; color: #A65C50">14 NOVEMBRE</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 21px; margin-top: 4px">Gymnastique</div></div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 22px; overflow: hidden"><div style="height: 140px; background: #F7E6B5"></div><div style="padding: 16px 20px 20px"><div style="font-size: 13px; font-weight: 700; color: #7D6527">8 OCTOBRE</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 21px; margin-top: 4px">Enduro du jeudi</div></div></a>
+</div>
+</div>
+
+<aside style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #F7E6B5; border-radius: 22px; padding: 24px; position: relative; overflow: hidden">
+<svg aria-hidden="true" style="position: absolute; right: 14px; top: 12px; transform-origin: 50% 95%; animation: balance 3s ease-in-out infinite" width="46" height="104" viewBox="0 0 120 270"><rect x="20" y="40" width="80" height="170" rx="18" fill="#9CC2E5"/><rect x="20" y="40" width="80" height="26" rx="12" fill="#83AFD9"/><path d="M20 206 L60 262 L100 206 Z" fill="#F3E3C8"/><path d="M48 246 L60 262 L72 246 Z" fill="#5A88B8"/><rect x="20" y="10" width="80" height="36" rx="16" fill="#F6D5D0"/><ellipse cx="46" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box: fill-box; transform-origin: center; animation: cligne 4s infinite"/><ellipse cx="74" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box: fill-box; transform-origin: center; animation: cligne 4s infinite"/><circle cx="48" cy="115" r="2.4" fill="#fff"/><circle cx="76" cy="115" r="2.4" fill="#fff"/><path d="M50 138 Q60 147 70 138" stroke="#2E3350" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="34" cy="136" rx="8" ry="5" fill="#F6D5D0"/><ellipse cx="86" cy="136" rx="8" ry="5" fill="#F6D5D0"/><g style="transform-origin: 100px 160px; animation: coucou 1.4s ease-in-out infinite"><path d="M100 160 Q118 150 116 128" stroke="#83AFD9" stroke-width="8" fill="none" stroke-linecap="round"/></g></svg>
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px">Le mot de l'enseignante</div>
+<p style="font-size: 16px; line-height: 1.55; margin: 10px 0 0; padding-right: 50px">Pensez à apporter des bottes pour la sortie de jeudi. Merci !</p>
+</div>
+<div style="background: #fff; border: 1px solid #E6DED2; border-radius: 22px; padding: 24px">
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-bottom: 12px">À venir</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 16px">
+<div style="display: flex; gap: 12px; align-items: center"><div style="width: 52px; flex: 0 0 auto; text-align: center; background: #CFE0F2; border-radius: 12px; padding: 6px 0; line-height: 1.1"><b style="font-size: 18px">4</b><br><span style="font-size: 12px">DÉC.</span></div>Sortie à la bibliothèque</div>
+<div style="display: flex; gap: 12px; align-items: center"><div style="width: 52px; flex: 0 0 auto; text-align: center; background: #F6D5D0; border-radius: 12px; padding: 6px 0; line-height: 1.1"><b style="font-size: 18px">18</b><br><span style="font-size: 12px">DÉC.</span></div>Spectacle de Noël</div>
+</div>
+</div>
+<div style="background: #CFE3D4; border-radius: 22px; padding: 24px">
+<div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px">Pour s'entraîner</div>
+<p style="font-size: 16px; line-height: 1.55; margin: 8px 0 12px">Les sons de la semaine et les fiches de lecture.</p>
+<a href="#" style="font-weight: 700; color: #2E3350">Voir les documents →</a>
+</div>
+</aside>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E6DED2; padding: 30px 40px; text-align: center; font-size: 14px; color: #6B7090">École Saint-Joseph · 7 rue du Lac, 85190 Maché · 02 51 54 23 05</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Cour de récré pastel</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF7F0}
+a{color:#3D4A7A}a:hover{color:#2E3350}
+@keyframes saute{0%{transform:translate(0,0)}6%{transform:translate(30px,-40px)}12%,22%{transform:translate(60px,0)}28%{transform:translate(120px,-40px)}34%,44%{transform:translate(180px,0)}50%{transform:translate(240px,-40px)}56%,66%{transform:translate(300px,0)}72%{transform:translate(360px,-40px)}78%,88%{transform:translate(420px,0)}100%{transform:translate(0,0)}}
+@keyframes page{0%,30%{transform:rotateY(0)}60%,100%{transform:rotateY(-170deg)}}
+@keyframes crayon{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-10px) rotate(var(--r))}}
+@keyframes trait{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+@keyframes flotte{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.btn{transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.btn:hover{transform:translateY(-3px)}
+.carte{transition:transform .25s ease,box-shadow .25s ease}
+.carte:hover{transform:translateY(-6px);box-shadow:0 18px 30px rgba(46,51,80,.12)}
+@keyframes cligne{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes coucou{0%,100%{transform:rotate(0)}50%{transform:rotate(-25deg)}}
+@keyframes balance{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+</style>
+</helmet>
+<div style="font-family: Nunito, sans-serif; color: #2E3350; overflow: hidden; position: relative">
+
+<header style="position: relative; z-index: 3; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 40px; max-width: 1280px; margin: 0 auto; box-sizing: border-box">
+<a href="#" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #2E3350">
+<div style="width: 54px; height: 54px; border-radius: 50%; background: #F6D5D0; display: flex; align-items: center; justify-content: center">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+</div>
+<div style="line-height: 1.1"><div style="font-family: Fraunces, serif; font-size: 23px; font-weight: 600">École Saint-Joseph</div><div style="font-size: 14px; color: #8A6F68; font-weight: 700; letter-spacing: .5px">MACHÉ · VENDÉE</div></div>
+</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px; font-weight: 700; font-size: 15px">
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #F7E6B5; color: #2E3350; text-decoration: none">L'école</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #CFE0F2; color: #2E3350; text-decoration: none">Nos classes</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #CFE3D4; color: #2E3350; text-decoration: none">Vie de l'école</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #F6D5D0; color: #2E3350; text-decoration: none">Cantine</a>
+<a href="#" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #DCD3F0; color: #2E3350; text-decoration: none">Infos pratiques</a>
+<a href="#contact" class="btn" style="padding: 10px 16px; border-radius: 999px; background: #2E3350; color: #fff; text-decoration: none">Contact</a>
+</nav>
+</header>
+
+<section style="position: relative; padding: 50px 40px 0; background: linear-gradient(#EEF4FA, #FBF7F0 70%)">
+<div style="position: relative; z-index: 2; max-width: 1140px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px">
+<div style="flex: 1 1 460px">
+<div style="display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 999px; background: #fff; border: 1px solid #E6DED2; font-weight: 700; font-size: 14px; color: #8A6F68">De la Toute Petite Section au CM2</div>
+<h1 style="font-family: Fraunces, serif; font-weight: 500; font-size: clamp(44px, 5.6vw, 74px); line-height: 1.04; margin: 22px 0 14px; letter-spacing: -1px">Apprendre, jouer et grandir <em style="color: #C9776A">ensemble</em></h1>
+<svg aria-hidden="true" width="300" height="20" viewBox="0 0 300 20" fill="none" style="display: block; max-width: 100%"><path d="M4 12 C 60 2, 120 18, 180 9 S 270 6, 296 12" stroke="#F2C36B" stroke-width="6" stroke-linecap="round" stroke-dasharray="520" style="animation: trait 2.6s ease-out infinite alternate"/></svg>
+<p style="font-size: 19px; line-height: 1.6; margin: 18px 0 30px; max-width: 500px; color: #4A5070">Bienvenue à l'école Saint-Joseph de Maché. Découvrez nos classes, la vie de l'école et toutes les informations utiles aux familles.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#" class="btn" style="padding: 16px 26px; border-radius: 16px; background: #2E3350; color: #fff; font-weight: 700; font-size: 17px; text-decoration: none">Inscrire mon enfant</a>
+<a href="#" class="btn" style="padding: 16px 26px; border-radius: 16px; background: #fff; color: #2E3350; font-weight: 700; font-size: 17px; text-decoration: none; border: 1.5px solid #D8D0C4">Menus de la cantine</a>
+</div>
+</div>
+
+<div aria-hidden="true" style="flex: 1 1 420px; position: relative; height: 380px">
+<svg style="position: absolute; left: 20px; bottom: 30px" width="230" height="150" viewBox="0 0 230 150"><rect x="10" y="104" width="200" height="34" rx="5" fill="#CFE0F2"/><rect x="10" y="104" width="14" height="34" fill="#B3CBE6"/><rect x="24" y="68" width="180" height="34" rx="5" fill="#F6D5D0"/><rect x="24" y="68" width="14" height="34" fill="#EDBDB6"/><rect x="18" y="32" width="190" height="34" rx="5" fill="#CFE3D4"/><rect x="18" y="32" width="14" height="34" fill="#B4D2BC"/><path d="M60 80 h110 M60 116 h120 M70 44 h100" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/></svg>
+<div style="position: absolute; right: 30px; top: 30px; width: 250px; height: 170px; perspective: 900px; animation: flotte 4s ease-in-out infinite">
+<div style="position: absolute; left: 0; top: 0; width: 125px; height: 170px; background: #fff; border-radius: 10px 2px 2px 10px; box-shadow: -4px 8px 16px rgba(46,51,80,.12); box-sizing: border-box; padding: 26px 18px; display: flex; flex-direction: column; gap: 10px"><div style="height: 6px; border-radius: 3px; background: #E6DED2"></div><div style="height: 6px; border-radius: 3px; background: #E6DED2; width: 80%"></div><div style="height: 6px; border-radius: 3px; background: #E6DED2"></div><div style="height: 40px; border-radius: 6px; background: #F7E6B5; margin-top: 6px"></div></div>
+<div style="position: absolute; left: 125px; top: 0; width: 125px; height: 170px; background: #fff; border-radius: 2px 10px 10px 2px; box-shadow: 4px 8px 16px rgba(46,51,80,.12); box-sizing: border-box; padding: 26px 18px; display: flex; flex-direction: column; gap: 10px"><div style="height: 40px; border-radius: 6px; background: #DCD3F0"></div><div style="height: 6px; border-radius: 3px; background: #E6DED2"></div><div style="height: 6px; border-radius: 3px; background: #E6DED2; width: 70%"></div><div style="height: 6px; border-radius: 3px; background: #E6DED2"></div></div>
+<div style="position: absolute; left: 125px; top: 0; width: 125px; height: 170px; background: #FDFBF7; border-radius: 2px 10px 10px 2px; transform-origin: left center; animation: page 5s ease-in-out infinite; box-shadow: 2px 4px 10px rgba(46,51,80,.08)"></div>
+</div>
+<svg style="position: absolute; right: 110px; bottom: 40px; --r: -18deg; animation: crayon 3s ease-in-out infinite" width="34" height="170" viewBox="0 0 34 170"><rect x="5" y="16" width="24" height="120" rx="3" fill="#F2C36B"/><rect x="5" y="16" width="24" height="12" fill="#E8B24F"/><path d="M5 136 L17 166 L29 136 Z" fill="#F3E3C8"/><path d="M13 156 L17 166 L21 156 Z" fill="#C99A3A"/><rect x="5" y="4" width="24" height="14" rx="4" fill="#F6D5D0"/></svg>
+<svg aria-hidden="true" style="position: absolute; right: 46px; bottom: 20px; transform-origin: 50% 95%; animation: balance 3s ease-in-out infinite" width="84" height="189" viewBox="0 0 120 270"><rect x="20" y="40" width="80" height="170" rx="18" fill="#9CC2E5"/><rect x="20" y="40" width="80" height="26" rx="12" fill="#83AFD9"/><path d="M20 206 L60 262 L100 206 Z" fill="#F3E3C8"/><path d="M48 246 L60 262 L72 246 Z" fill="#5A88B8"/><rect x="20" y="10" width="80" height="36" rx="16" fill="#F6D5D0"/><ellipse cx="46" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box: fill-box; transform-origin: center; animation: cligne 4s infinite"/><ellipse cx="74" cy="118" rx="7" ry="9" fill="#2E3350" style="transform-box: fill-box; transform-origin: center; animation: cligne 4s infinite"/><circle cx="48" cy="115" r="2.4" fill="#fff"/><circle cx="76" cy="115" r="2.4" fill="#fff"/><path d="M50 138 Q60 147 70 138" stroke="#2E3350" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="34" cy="136" rx="8" ry="5" fill="#F6D5D0"/><ellipse cx="86" cy="136" rx="8" ry="5" fill="#F6D5D0"/><g style="transform-origin: 100px 160px; animation: coucou 1.4s ease-in-out infinite"><path d="M100 160 Q118 150 116 128" stroke="#83AFD9" stroke-width="8" fill="none" stroke-linecap="round"/></g></svg>
+<svg style="position: absolute; right: 10px; bottom: 50px; --r: 22deg; animation: crayon 3.2s ease-in-out infinite; animation-delay: -2s" width="34" height="150" viewBox="0 0 34 170"><rect x="5" y="16" width="24" height="120" rx="3" fill="#E9A49A"/><rect x="5" y="16" width="24" height="12" fill="#DF8E83"/><path d="M5 136 L17 166 L29 136 Z" fill="#F3E3C8"/><path d="M13 156 L17 166 L21 156 Z" fill="#B8665B"/><rect x="5" y="4" width="24" height="14" rx="4" fill="#F6D5D0"/></svg>
+</div>
+</div>
+
+<div aria-hidden="true" style="position: relative; max-width: 1140px; margin: 30px auto 0; height: 170px">
+<div style="position: absolute; left: 50%; bottom: 20px; margin-left: -330px; width: 660px; height: 130px">
+<svg width="660" height="130" viewBox="0 0 660 130" fill="none" stroke="#B9AFA1" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 4"><rect x="10" y="35" width="60" height="60" rx="4"/><rect x="70" y="35" width="60" height="60" rx="4"/><rect x="130" y="5" width="60" height="60" rx="4"/><rect x="130" y="65" width="60" height="60" rx="4"/><rect x="190" y="35" width="60" height="60" rx="4"/><rect x="250" y="5" width="60" height="60" rx="4"/><rect x="250" y="65" width="60" height="60" rx="4"/><rect x="310" y="35" width="60" height="60" rx="4"/><rect x="370" y="5" width="60" height="60" rx="4"/><rect x="370" y="65" width="60" height="60" rx="4"/><rect x="430" y="35" width="60" height="60" rx="4"/><path d="M490 15 A 50 50 0 0 1 490 115"/></svg>
+<div style="position: absolute; inset: 0; font-family: Fraunces, serif; font-size: 22px; color: #9D9283">
+<span style="position: absolute; left: 32px; top: 50px">1</span><span style="position: absolute; left: 92px; top: 50px">2</span><span style="position: absolute; left: 152px; top: 20px">3</span><span style="position: absolute; left: 152px; top: 80px">4</span><span style="position: absolute; left: 212px; top: 50px">5</span><span style="position: absolute; left: 272px; top: 20px">6</span><span style="position: absolute; left: 272px; top: 80px">7</span><span style="position: absolute; left: 332px; top: 50px">8</span><span style="position: absolute; left: 392px; top: 20px">9</span><span style="position: absolute; left: 386px; top: 80px">10</span><span style="position: absolute; left: 452px; top: 50px">11</span><span style="position: absolute; left: 500px; top: 50px; font-style: italic">Ciel</span>
+</div>
+<div style="position: absolute; left: 28px; top: 52px; width: 26px; height: 20px; border-radius: 50%; background: #C9776A; box-shadow: 0 4px 0 rgba(0,0,0,.1); animation: saute 7s ease-in-out infinite"></div>
+</div>
+</div>
+</section>
+
+<section style="padding: 30px 40px 70px">
+<div style="max-width: 1100px; margin: 0 auto; background: #F7E6B5; border-radius: 26px; padding: 26px 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 22px">
+<div style="width: 64px; height: 64px; border-radius: 18px; background: #fff; display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+<div style="flex: 1 1 300px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 26px">Portes ouvertes</div><div style="font-size: 17px; margin-top: 4px; color: #4A5070">Venez visiter les classes et rencontrer l'équipe. [DATE ET HORAIRES]</div></div>
+<a href="#" class="btn" style="padding: 14px 22px; border-radius: 14px; background: #2E3350; color: #fff; font-weight: 700; text-decoration: none">En savoir plus</a>
+</div>
+</section>
+
+<section style="padding: 20px 40px 80px">
+<div style="max-width: 1100px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 34px"><h2 style="font-family: Fraunces, serif; font-weight: 500; font-size: 46px; margin: 0">Nos six classes</h2><div style="font-size: 17px; color: #6B7090">Les actualités et les photos de chaque classe</div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 18px">
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #F7E6B5; border-radius: 22px; padding: 24px 18px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/></svg><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 14px">PS-MS</div><div style="font-size: 15px; color: #5A5F7D">Petits &amp; moyens</div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #F6D5D0; border-radius: 22px; padding: 24px 18px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 14px">MS-GS</div><div style="font-size: 15px; color: #5A5F7D">Moyens &amp; grands</div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #CFE0F2; border-radius: 22px; padding: 24px 18px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 14px">CP-CE1</div><div style="font-size: 15px; color: #5A5F7D">Premières lectures</div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #CFE3D4; border-radius: 22px; padding: 24px 18px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21H3z"/><path d="M14 6l4 4"/></svg><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 14px">CE1-CE2</div><div style="font-size: 15px; color: #5A5F7D">Écrire &amp; compter</div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #DCD3F0; border-radius: 22px; padding: 24px 18px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 14px">CE2-CM1</div><div style="font-size: 15px; color: #5A5F7D">Explorer le monde</div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #F3DCC4; border-radius: 22px; padding: 24px 18px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E3350" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 28px; margin-top: 14px">CM2</div><div style="font-size: 15px; color: #5A5F7D">En route pour le collège</div></a>
+</div>
+</div>
+</section>
+
+<section style="background: #EEF4FA; padding: 80px 40px">
+<div style="max-width: 1100px; margin: 0 auto">
+<h2 style="font-family: Fraunces, serif; font-weight: 500; font-size: 46px; margin: 0 0 34px">Les dernières nouvelles</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px">
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 22px; overflow: hidden"><div style="height: 150px; background: #F6D5D0; display: flex; align-items: center; justify-content: center; color: #8A6F68; font-weight: 700">[PHOTO]</div><div style="padding: 18px 20px 22px"><div style="font-size: 13px; font-weight: 700; color: #A65C50; letter-spacing: .4px">14 NOVEMBRE · CP-CE1</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-top: 6px">Gymnastique</div></div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 22px; overflow: hidden"><div style="height: 150px; background: #CFE3D4; display: flex; align-items: center; justify-content: center; color: #4F7259; font-weight: 700">[PHOTO]</div><div style="padding: 18px 20px 22px"><div style="font-size: 13px; font-weight: 700; color: #3F6B4C; letter-spacing: .4px">5 NOVEMBRE · TOUTE L'ÉCOLE</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-top: 6px">Portes ouvertes</div></div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 22px; overflow: hidden"><div style="height: 150px; background: #DCD3F0; display: flex; align-items: center; justify-content: center; color: #65588F; font-weight: 700">[PHOTO]</div><div style="padding: 18px 20px 22px"><div style="font-size: 13px; font-weight: 700; color: #5E4F94; letter-spacing: .4px">16 OCTOBRE · CE2-CM1</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-top: 6px">Notre classe pourrait être un musée !</div></div></a>
+<a href="#" class="carte" style="text-decoration: none; color: #2E3350; background: #fff; border-radius: 22px; overflow: hidden"><div style="height: 150px; background: #F7E6B5; display: flex; align-items: center; justify-content: center; color: #8A7340; font-weight: 700">[PHOTO]</div><div style="padding: 18px 20px 22px"><div style="font-size: 13px; font-weight: 700; color: #7D6527; letter-spacing: .4px">8 OCTOBRE · CP-CE1</div><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-top: 6px">Enduro du jeudi</div></div></a>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding: 70px 40px 50px">
+<div style="max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div style="background: #fff; border: 1px solid #E6DED2; border-radius: 22px; padding: 26px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-bottom: 8px">Nous trouver</div><div style="font-size: 17px; line-height: 1.55; color: #4A5070">7 rue du Lac<br>85190 Maché</div></div>
+<div style="background: #fff; border: 1px solid #E6DED2; border-radius: 22px; padding: 26px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-bottom: 8px">Nous joindre</div><div style="font-size: 17px; line-height: 1.55; color: #4A5070">02 51 54 23 05<br>ec.mache.stjoseph@ddec85.org</div></div>
+<div style="background: #fff; border: 1px solid #E6DED2; border-radius: 22px; padding: 26px"><div style="font-family: Fraunces, serif; font-weight: 600; font-size: 22px; margin-bottom: 8px">Autour de l'école</div><div style="font-size: 17px; line-height: 1.55; color: #4A5070">Cantine &amp; menus · Le Bilboquet · OGEC</div></div>
+</div>
+<div style="text-align: center; margin-top: 44px; font-size: 14px; color: #6B7090">École Saint-Joseph de Maché · Enseignement catholique de Vendée · Mentions légales</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2400}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
